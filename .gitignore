@@ -1,0 +1,9 @@
+# KiCad local/session files
+*.lck
+~*
+.kicad_prl
+.history/
+*-backups/
+_autosaves/
+fp-info-cache
+*.kicad_prl
