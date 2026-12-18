@@ -18,7 +18,7 @@ Back:
 
 ## What I made my own
 
-The back of the card has a Christmas SVG scene with pine trees, stars, and deer, plus my handle @avyuktjs. On the front I added a QR code that opens my GitHub profile, inside the antenna, and the text "Hello, star my repo on GitHub".
+The back of the card has a Christmas SVG scene with pine trees, stars, and deer, plus my handle @avyuktjs. On the front I added a QR code that opens my GitHub profile, inside the antenna, plus the text "Hey yo lesgo" at the top and "Hello, star my repo on GitHub" at the bottom.
 
 The circuit is the NFC tag from the guide: NT3H2111, 25 x 48 mm antenna, 220 nF capacitor, and an LED with a 47 ohm resistor on the harvested rail.
 
